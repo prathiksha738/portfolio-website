@@ -1,0 +1,611 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Prathikshaa M Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --white:#fff; --offwhite:#faf8f4; --ink:#1c1f26; --navy:#14213d; --gold:#b79a5b; --gold-soft:#e9dfc6;
+  --grey:#8b8e95; --grey-soft:#ececec; --line:#e4e0d6;
+  --serif:'Cormorant Garamond','Playfair Display',Georgia,serif;
+  --sans:'Inter','Helvetica Neue',Arial,sans-serif;
+  --max:1180px; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0 0 .5em;color:var(--navy)}
+h1{font-size:clamp(2.2rem,6vw,4.8rem);letter-spacing:.03em}
+h2{font-size:clamp(1.9rem,4vw,3rem)}
+h3{font-size:1.5rem}
+h4{font-size:1.1rem;font-family:var(--sans);font-weight:600;letter-spacing:.02em}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:.7rem 1rem;z-index:200}
+.skip:focus{left:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.eyebrow{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:1rem;display:block}
+.rule{width:56px;height:1px;background:var(--gold);margin:1.2rem 0 1.8rem;border:0}
+section.block{padding:96px 0}
+section.alt{background:var(--offwhite)}
+.lead{font-size:1.15rem;color:#3b3f48;max-width:720px}
+.muted{color:var(--grey)}
+
+/* header */
+header.site{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-family:var(--serif);font-size:1.35rem;letter-spacing:.12em;color:var(--navy);line-height:1.05;display:block}
+.logo small{display:block;font-style:italic;font-size:.95rem;letter-spacing:.08em;color:var(--gold)}
+.alias{font-family:var(--serif);font-style:italic;font-size:clamp(1.6rem,3.4vw,2.4rem);color:var(--gold);margin:-.2rem 0 .2rem}
+nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+nav.main a{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:#3b3f48;padding:.4rem 0;position:relative;transition:color .3s}
+nav.main a::after{content:'';position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--gold);transition:width .4s var(--ease)}
+nav.main a:hover,nav.main a.active{color:var(--navy)}
+nav.main a:hover::after,nav.main a.active::after{width:100%}
+.menu-btn{display:none;background:none;border:1px solid var(--line);padding:.5rem .8rem;font:inherit;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+@media(max-width:1080px){
+  .menu-btn{display:block}
+  nav.main{position:absolute;top:72px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;padding:12px 24px 24px}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{display:block;padding:.7rem 0}
+}
+
+/* buttons */
+.btn{display:inline-block;padding:.95rem 1.8rem;border:1px solid var(--navy);font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;cursor:pointer;background:transparent;color:var(--navy);font-family:var(--sans);transition:all .35s var(--ease)}
+.btn:hover{background:var(--navy);color:#fff}
+.btn.primary{background:var(--navy);color:#fff}
+.btn.primary:hover{background:var(--gold);border-color:var(--gold)}
+.btn.ghost{border-color:var(--line);color:#3b3f48}
+.btn-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:1.8rem}
+
+/* hero */
+.hero{padding:104px 0 96px;display:flex;align-items:center;background:linear-gradient(180deg,#fff 0%,var(--offwhite) 100%);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;right:-8%;top:10%;width:520px;height:520px;border:1px solid var(--gold-soft);border-radius:50%}
+.hero::after{content:'';position:absolute;right:2%;top:22%;width:300px;height:300px;border:1px solid var(--gold-soft);border-radius:50%}
+.hero .wrap{position:relative;z-index:1}
+.hero .sub{font-family:var(--serif);font-style:italic;font-size:clamp(1.2rem,2.4vw,1.7rem);color:var(--gold);margin:.4rem 0 1.6rem}
+.hero .lead p{margin-bottom:.8rem}
+.philosophy-line{margin-top:2.2rem;font-size:.85rem;letter-spacing:.1em;color:var(--grey);text-transform:uppercase}
+.fade{opacity:0;transform:translateY(18px);animation:rise .9s var(--ease) forwards}
+.fade.d1{animation-delay:.15s}.fade.d2{animation-delay:.3s}.fade.d3{animation-delay:.45s}.fade.d4{animation-delay:.6s}
+@keyframes rise{to{opacity:1;transform:none}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.fade,.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* layout helpers */
+.grid{display:grid;gap:28px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.split{display:grid;grid-template-columns:1fr 2fr;gap:64px}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:24px}}
+
+/* cards */
+.card{border:1px solid var(--line);background:#fff;padding:28px;transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .3s;display:flex;flex-direction:column;min-height:100%}
+a.card:hover,.card.hover:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(20,33,61,.35);border-color:var(--gold)}
+.card h3{font-size:1.35rem;margin-bottom:.4rem}
+.card .meta{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);margin-bottom:.8rem}
+.card p{font-size:.95rem;color:#3b3f48}
+.badge{display:inline-block;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;padding:.28rem .6rem;border:1px solid var(--gold);color:#7d6733;background:#fbf7ea;font-weight:600}
+.badge.fict{border-color:var(--grey);color:#555;background:#f3f3f3}
+.badge.planned{border-color:var(--line);color:var(--grey);background:#fff}
+.badge.progress{border-color:#9db6d6;color:#2b4f7d;background:#eef4fb}
+.badge.done{border-color:#9cc3a4;color:#2d6a3e;background:#eef7f0}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.chips li{border:1px solid var(--line);padding:.45rem .9rem;font-size:.85rem;background:#fff}
+.chips.tight li{padding:.3rem .7rem;font-size:.8rem}
+.list{margin:0;padding-left:1.1rem}.list li{margin-bottom:.4rem}
+.check{list-style:none;padding:0;margin:0}.check li{padding:.45rem 0 .45rem 1.6rem;position:relative;border-bottom:1px solid var(--grey-soft);font-size:.95rem}
+.check li::before{content:'';position:absolute;left:0;top:1.05rem;width:8px;height:1px;background:var(--gold)}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:2.2rem}
+.filters button{font:inherit;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:.55rem 1rem;border:1px solid var(--line);background:#fff;cursor:pointer;transition:all .3s}
+.filters button:hover{border-color:var(--gold)}
+.filters button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.group-title{margin:3rem 0 1.4rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+.search{width:100%;max-width:420px;padding:.85rem 1rem;border:1px solid var(--line);font:inherit;margin-bottom:1.4rem}
+
+/* page hero */
+.page-head{padding:88px 0 56px;background:var(--offwhite);border-bottom:1px solid var(--line)}
+.crumb{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);margin-bottom:1.2rem;display:block}
+.crumb a:hover{color:var(--gold)}
+
+/* detail */
+.detail-sec{padding:1.6rem 0;border-bottom:1px solid var(--grey-soft)}
+.detail-sec h4{color:var(--gold);text-transform:uppercase;font-size:.74rem;letter-spacing:.22em;margin-bottom:.6rem}
+.placeholder{color:var(--grey);font-style:italic;font-size:.95rem}
+.notice{border-left:2px solid var(--gold);background:#fbf7ea;padding:1rem 1.2rem;font-size:.92rem;margin:1.2rem 0}
+details.expand{border:1px solid var(--line);margin-bottom:10px;background:#fff}
+details.expand summary{cursor:pointer;padding:1rem 1.2rem;font-weight:600;font-size:.92rem;list-style:none;display:flex;justify-content:space-between}
+details.expand summary::after{content:'+';color:var(--gold);font-size:1.2rem;line-height:1}
+details.expand[open] summary::after{content:'–'}
+details.expand .in{padding:0 1.2rem 1.2rem}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 28px;list-style:none;border-left:1px solid var(--gold-soft)}
+.timeline li{position:relative;padding:0 0 1.8rem}
+.timeline li::before{content:'';position:absolute;left:-34px;top:.45rem;width:11px;height:11px;border-radius:50%;background:#fff;border:1px solid var(--gold)}
+.timeline li.planned::before{border-style:dashed}
+.timeline .when{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.timeline li button{all:unset;cursor:pointer;display:block}
+.timeline .note{display:none;font-size:.92rem;color:#3b3f48;margin-top:.3rem}
+.timeline li.open .note{display:block}
+
+/* forms */
+form.contact label{display:block;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;margin:1.1rem 0 .4rem;font-weight:600}
+form.contact input,form.contact select,form.contact textarea{width:100%;padding:.9rem 1rem;border:1px solid var(--line);font:inherit;background:#fff}
+form.contact textarea{min-height:150px;resize:vertical}
+.err{color:#9b2c2c;font-size:.82rem;margin-top:.3rem;min-height:1em}
+.hp{position:absolute;left:-9999px}
+.status{margin-top:1rem;padding:1rem;border:1px solid var(--line);display:none;font-size:.92rem}
+.status.show{display:block}
+
+/* footer */
+footer.site{background:var(--navy);color:#cfd3dc;padding:64px 0 32px}
+footer.site h4{color:#fff;font-family:var(--serif);font-size:1.5rem;letter-spacing:.14em}
+footer.site a:hover{color:var(--gold)}
+footer.site .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+@media(max-width:760px){footer.site .cols{grid-template-columns:1fr}}
+footer.site ul{list-style:none;margin:0;padding:0}footer.site li{margin-bottom:.5rem;font-size:.9rem}
+footer.site .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:40px;padding-top:20px;font-size:.78rem;color:#9aa0ae}
+
+/* cv (screen + print) */
+.cv-sheet{max-width:820px;margin:0 auto;background:#fff;padding:56px;border:1px solid var(--line)}
+.cv-sheet h1{font-size:2.6rem;letter-spacing:.1em;margin-bottom:.2rem}
+.cv-sheet h2{font-size:.78rem;font-family:var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--line);padding-bottom:.4rem;margin:1.8rem 0 .8rem}
+.cv-sheet p,.cv-sheet li{font-size:.92rem}
+@media print{
+  header.site,footer.site,.page-head,.no-print,.skip{display:none!important}
+  .cv-sheet{border:0;padding:0;max-width:none}
+  body{font-size:11pt}
+  section.block{padding:0}
+}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:1.6rem}
+.tabs button{font:inherit;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:.55rem 1rem;border:1px solid var(--line);background:#fff;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.empty{border:1px dashed var(--line);padding:2rem;text-align:center;color:var(--grey);background:#fff}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.gallery .slot{aspect-ratio:4/5;border:1px dashed var(--line);background:var(--offwhite);display:flex;align-items:center;justify-content:center;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);text-align:center;padding:10px}
+
+/* back button */
+.backbar{background:#fff;border-bottom:1px solid var(--line);padding:14px 0}
+.back-btn{font:inherit;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--navy);background:transparent;border:1px solid var(--line);padding:.6rem 1.1rem;cursor:pointer;transition:all .3s var(--ease)}
+.back-btn:hover{border-color:var(--gold);color:#7d6733}
+@media print{.backbar{display:none!important}}
+
+html{color-scheme:light}
+body{background:var(--white);color:var(--ink)}
+.reveal,.fade{opacity:1!important;transform:none!important;animation:none!important}
+header.site{top:env(safe-area-inset-top,0px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#fff;z-index:150}
+.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.cv-sheet{padding:32px 24px}
+
+</style>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#home" aria-label="Prathikshaa M, Élise — home">PRATHIKSHAA M<small>Élise</small></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="main" id="mainNav" aria-label="Primary"><ul id="navList"></ul></nav>
+  </div>
+</header>
+<main id="main" tabindex="-1"><div class="wrap" style="padding:120px 24px">Loading…</div></main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div><h4>PRATHIKSHAA M</h4><p style="font-family:var(--serif);font-style:italic;color:#e9dfc6;margin:0 0 .6rem">Élise</p><p id="footTag"></p></div>
+      <div><ul id="footNav"></ul></div>
+      <div><ul id="footLinks"></ul></div>
+    </div>
+    <div class="legal">© <span id="year"></span> Prathikshaa M. Planned items, concepts and fictional case studies are labelled as such throughout this site.</div>
+  </div>
+</footer>
+
+
+
+<script>window.__DATA__ = {"site": {"name": "Prathikshaa M", "officialName": "Prathikshaa M", "officialNameConfirmed": true, "tagline": "Everything you are. Everything you can become.", "heroLine": "Entrepreneurial Mindset. Global Perspective. Creative Vision.", "positioning": "An aspiring global business professional and entrepreneur exploring the intersection of business, marketing, technology, finance, creativity and innovation.", "intro": ["I'm an aspiring international business professional with a strong interest in entrepreneurship, international marketing, finance, technology and innovation.", "I enjoy exploring ideas, understanding business challenges, building practical projects and discovering opportunities that can create meaningful value.", "My journey combines business education, independent learning, research, creative exploration and entrepreneurial experimentation."], "location": "Tamil Nadu, India", "interests": ["Business management and entrepreneurship", "International marketing and brand management", "Finance, financial analysis and investing", "Sales, business development and revenue management", "Artificial intelligence and emerging technology", "Fashion, luxury branding and design", "Modelling and creative industries", "Research and innovation", "Leadership and public speaking", "Education technology and future learning systems"], "story": ["I am a commerce student with an international business background and an interest in understanding how the global business environment works.", "My curiosity extends beyond textbooks. I want to understand real-world business operations, consumer behaviour, marketing strategies, finance, technology, entrepreneurship and international markets.", "I enjoy developing business ideas, experimenting with concepts, researching industries and learning through practical projects."], "philosophy": ["Learn continuously.", "Build instead of only imagining.", "Understand before investing.", "Combine creativity with analytical thinking.", "Think internationally.", "Build businesses that solve real problems.", "Value long-term growth over short-term attention.", "Turn knowledge into practical outcomes."], "ambition": "To establish myself as a globally capable entrepreneur and business leader, build innovative companies, develop technology-driven solutions and create meaningful opportunities through business and education.", "timeline": [{"date": "", "title": "Began B.Com International Business", "note": "Dr. N.G.P. Arts and Science College.", "kind": "education"}, {"date": "Sept 2027 (target)", "title": "Planned MSc International Marketing and Management", "note": "University of Sheffield, UK. Planned future study — not yet commenced.", "kind": "planned"}], "education": {"undergraduate": {"institution": "Dr. N.G.P. Arts and Science College", "qualification": "B.Com. International Business", "period": "", "semesterResults": [], "subjects": [], "achievements": [], "researchProjects": [], "conferences": [], "certificates": [], "activities": [], "percentage": "65%+"}, "postgraduate": {"programme": "MSc International Marketing and Management", "university": "University of Sheffield, United Kingdom", "intake": "September 2027", "status": "Confirmed plan — postgraduate study not yet commenced.", "confirmed": true}, "interests": ["International marketing", "Consumer behaviour", "Strategic marketing", "Global brand management", "Marketing research", "Digital marketing", "International business strategy", "Business analytics", "Entrepreneurship", "Innovation and technology"], "timeline": [{"when": "Present", "what": "B.Com International Business — in progress"}, {"when": "Sept 2027 (target)", "what": "MSc International Marketing and Management — planned"}]}, "research": {"categories": ["Academic research", "Marketing research", "International business research", "Consumer behaviour", "Entrepreneurship", "Finance", "Artificial intelligence", "Technology and innovation", "Fashion and retail"], "current": {"status": "Planned", "title": "", "direction": "A practical research project in Tiruppur and/or Coimbatore, Tamil Nadu, connecting international marketing and business concepts with local industries and real-world market conditions.", "fields": ["Research title", "Abstract", "Research objectives", "Research questions", "Literature review", "Research methodology", "Sampling", "Questionnaire", "Data analysis", "Findings", "Recommendations", "Final report"]}, "publications": [{"status": "Placeholder — not published", "title": "Future publication 1", "authors": "", "venue": "", "date": "", "doi": "", "abstract": "", "pdf": ""}, {"status": "Placeholder — not published", "title": "Future publication 2", "authors": "", "venue": "", "date": "", "doi": "", "abstract": "", "pdf": ""}]}, "creative": {"interests": ["Fashion modelling", "Editorial modelling", "Beauty", "Luxury lifestyle", "Jewellery", "Commercial modelling", "UGC content", "Fashion campaigns", "Runway", "Personal styling"], "aesthetic": ["European quiet luxury", "British classic", "Korean contemporary", "Italian refinement", "Old-money-inspired styling"], "galleries": ["Digitals", "Editorial", "Beauty", "Jewellery", "Lifestyle", "Commercial", "Runway", "UGC", "Fashion lookbooks"], "collection": {"number": "001", "title": "The Art of Tailoring", "theme": "Quiet luxury", "influence": "Italian refinement", "fields": ["Concept", "Moodboard", "Styling", "Outfit references", "Photography", "Creative direction", "Final images"]}, "note": "No modelling assignments, agency representation, clients or bookings are claimed. Galleries are empty until real images are added."}, "communication": {"areas": ["Public speaking", "Interviewing", "Panel discussions", "Live speaking", "Presentation skills", "Professional communication", "Business storytelling", "Leadership communication"], "note": "Planned speeches are kept separate from delivered speeches. The media gallery stays empty until recordings, presentations, certificates or event participation exist."}, "academy": {"intro": "A dedicated space for continuous professional development: real business cases, practical projects, simulations, financial models, market research, strategic thinking, digital tools and portfolio creation.", "approach": ["Real business cases", "Practical projects", "Business simulations", "Financial models", "Market research", "Strategic thinking", "Digital tools", "Portfolio creation", "Industry knowledge"], "timeline": []}, "global": {"interests": ["International markets", "Global business", "Cross-cultural marketing", "International entrepreneurship", "Global partnerships", "International education", "Emerging economies", "Global consumer trends", "International brand expansion"], "note": "No international experience or travel history is claimed."}, "achievementCategories": ["Academic achievements", "Professional certifications", "Online courses", "Competitions", "Conferences", "Research presentations", "Projects", "Publications", "Leadership", "Speaking engagements", "Business milestones", "Creative achievements"], "achievements": [], "upcoming": [], "journalCategories": ["Business observations", "Startup ideas", "Marketing insights", "International business", "Technology trends", "AI developments", "Fashion industry", "Entrepreneurial lessons", "Research reflections", "Learning experiences"], "journal": [], "contact": {"email": "prathikshaatup@gmail.com", "linkedin": "", "instagram": "https://www.instagram.com/eli_se.50", "otherLinks": [], "instagramHandle": "@eli_se.50"}, "cv": {"summary": "", "experience": [], "certifications": [], "variants": ["Master CV", "Business and management CV", "Marketing CV", "Sales and business development CV", "Research CV", "Creative and modelling profile"], "note": "No employment experience, qualifications or certifications are listed until you supply them."}, "alias": "Élise"}, "projects": {"filters": ["All Projects", "Business Strategy", "Marketing", "Sales", "Finance", "Technology", "Research", "Fashion", "Modelling", "Communication"], "statuses": ["Planned", "In Progress", "Completed", "Published"], "statusRule": "A project may only be marked Completed or Published when real work and evidence exist.", "items": [{"id": "ceo-01-strategy-business-plan", "group": "CEO & Entrepreneurship", "categories": ["Business Strategy"], "title": "Company Strategy & 3-Year Business Plan", "industry": "Startup / Business Strategy", "status": "Planned", "fictional": false, "summary": "A comprehensive business strategy and three-year plan for a startup.", "includes": ["Vision and mission", "Business objectives", "Market analysis", "Competitor analysis", "Business model", "Revenue strategy", "Operational strategy", "Growth strategy", "Three-year roadmap", "Risk analysis"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "ceo-02-financial-model-runway", "group": "CEO & Entrepreneurship", "categories": ["Finance"], "title": "Startup Financial Model & Cash Runway", "industry": "Startup Finance", "status": "Planned", "fictional": false, "summary": "A practical startup financial model covering costs, projections and cash runway.", "includes": ["Startup costs", "Revenue projections", "Expense forecasts", "Cash flow", "Profit and loss", "Break-even analysis", "Cash runway", "Financial scenarios", "Investment requirements"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "ceo-03-customer-discovery-mvp", "group": "CEO & Entrepreneurship", "categories": ["Research", "Business Strategy"], "title": "Customer Discovery & MVP Validation", "industry": "Product Validation", "status": "Planned", "fictional": false, "summary": "A customer research and validation project leading to an MVP concept.", "includes": ["Customer personas", "Customer interviews", "Surveys", "Customer pain points", "Market validation", "MVP concept", "Product feedback", "Validation findings"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "ceo-04-operating-system-kpi", "group": "CEO & Entrepreneurship", "categories": ["Business Strategy"], "title": "Operating System & KPI Dashboard", "industry": "Business Operations", "status": "Planned", "fictional": false, "summary": "A practical company operating system with KPIs, reporting and management review.", "includes": ["Business objectives", "KPI framework", "Department responsibilities", "Weekly reporting", "Performance dashboards", "Operational workflows", "Management review system", "Business performance tracking"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "ceo-05-gtm-growth", "group": "CEO & Entrepreneurship", "categories": ["Marketing", "Business Strategy"], "title": "Go-to-Market & Growth Expansion", "industry": "Market Entry", "status": "Planned", "fictional": false, "summary": "A complete market-entry and expansion strategy.", "includes": ["Target market", "Customer segmentation", "Positioning", "Pricing", "Distribution", "Marketing channels", "Launch strategy", "Customer acquisition", "Retention", "Growth measurement"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "ceo-06-product-launch-office", "group": "CEO & Entrepreneurship", "categories": ["Marketing", "Business Strategy"], "title": "Founder's Product Launch Office", "industry": "Product Launch", "status": "Planned", "fictional": false, "summary": "A complete product launch management system.", "includes": ["Product concept", "Customer research", "Product development", "Brand identity", "Packaging", "Pricing", "Launch calendar", "Marketing campaign", "Website", "Launch performance"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "ceo-07-sales-pipeline-dashboard", "group": "CEO & Entrepreneurship", "categories": ["Sales", "Finance"], "title": "Sales Pipeline & Revenue Dashboard", "industry": "Sales Management", "status": "Planned", "fictional": false, "summary": "A sales management and reporting system with a revenue dashboard.", "includes": ["Lead tracking", "Pipeline stages", "Sales conversion", "Revenue forecasting", "Customer tracking", "Sales performance", "Revenue dashboard"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "ceo-08-influencer-partnership", "group": "CEO & Entrepreneurship", "categories": ["Marketing"], "title": "Influencer & Partnership Campaign", "industry": "Influencer Marketing", "status": "Planned", "fictional": false, "summary": "A complete influencer marketing and partnership strategy.", "includes": ["Influencer identification", "Audience analysis", "Campaign objectives", "Partnership strategy", "Budget", "Campaign content", "Performance measurement", "ROI analysis"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "sales-01-consumer-retail", "group": "Sales & Business Development", "categories": ["Sales"], "title": "Consumer & Retail Sales Strategy", "industry": "Retail & Consumer Sales", "status": "Planned", "fictional": false, "summary": "Demonstrates practical knowledge of sales strategy, customer acquisition, negotiation, pipeline management, revenue generation and business development.", "includes": ["Sales strategy", "Customer acquisition", "Negotiation", "Pipeline management", "Revenue generation", "Business development"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "sales-02-lead-gen-revenue", "group": "Sales & Business Development", "categories": ["Sales"], "title": "Lead Generation & Revenue Management", "industry": "Lead Generation", "status": "Planned", "fictional": false, "summary": "Demonstrates practical knowledge of sales strategy, customer acquisition, negotiation, pipeline management, revenue generation and business development.", "includes": ["Sales strategy", "Customer acquisition", "Negotiation", "Pipeline management", "Revenue generation", "Business development"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "sales-03-high-value-closing", "group": "Sales & Business Development", "categories": ["Sales"], "title": "High-Value Sales & Closing Strategy", "industry": "High-Value Sales", "status": "Planned", "fictional": false, "summary": "Demonstrates practical knowledge of sales strategy, customer acquisition, negotiation, pipeline management, revenue generation and business development.", "includes": ["Sales strategy", "Customer acquisition", "Negotiation", "Pipeline management", "Revenue generation", "Business development"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "sales-04-global-bd", "group": "Sales & Business Development", "categories": ["Sales"], "title": "Global Business Development Strategy", "industry": "International Business Development", "status": "Planned", "fictional": false, "summary": "Demonstrates practical knowledge of sales strategy, customer acquisition, negotiation, pipeline management, revenue generation and business development.", "includes": ["Sales strategy", "Customer acquisition", "Negotiation", "Pipeline management", "Revenue generation", "Business development"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "sales-05-sales-ops", "group": "Sales & Business Development", "categories": ["Sales"], "title": "Sales Operations & Performance Management", "industry": "Sales Operations", "status": "Planned", "fictional": false, "summary": "Demonstrates practical knowledge of sales strategy, customer acquisition, negotiation, pipeline management, revenue generation and business development.", "includes": ["Sales strategy", "Customer acquisition", "Negotiation", "Pipeline management", "Revenue generation", "Business development"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "styleverse-ai", "group": "STYLEVERSE AI (Fictional Case Study)", "categories": ["Business Strategy", "Marketing", "Technology", "Fashion"], "title": "STYLEVERSE AI — AI Fashion Startup Simulation", "industry": "Fashion Technology (UK market)", "status": "Planned", "fictional": true, "summary": "A fictional early-stage AI fashion platform targeting the UK market. Launch product: AI Personal Stylist + Digital Wardrobe. Model: B2C + B2B. Primary customers: everyday fashion consumers. Objective: build brand recognition and reach 5,000 registered users within 12 months.", "includes": ["Company introduction", "Vision and mission", "Customer problem", "Target audience", "Customer personas", "Market research", "Competitor analysis", "Product concept", "AI personal styling", "Digital wardrobe", "Business model", "Revenue model", "Brand identity", "Product launch", "Marketing strategy", "Influencer partnerships", "Customer acquisition", "Retention strategy", "KPI dashboard", "Financial model", "Three-year growth strategy"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}, "disclaimer": "STYLEVERSE AI is a fictional portfolio case study. It is not a real operating company."}, {"id": "aifashion-01-personal-styling", "group": "AI & Fashion Innovation", "categories": ["Technology", "Fashion", "Research"], "title": "AI-Powered Personal Styling", "industry": "Fashion & Technology", "status": "Planned", "fictional": false, "summary": "Planned project space exploring how technology can transform fashion discovery, consumer experiences and retail operations.", "includes": ["Concept exploration", "Research and analysis", "Findings and applications"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "aifashion-02-digital-wardrobe", "group": "AI & Fashion Innovation", "categories": ["Technology", "Fashion", "Research"], "title": "Digital Wardrobe Technology", "industry": "Fashion & Technology", "status": "Planned", "fictional": false, "summary": "Planned project space exploring how technology can transform fashion discovery, consumer experiences and retail operations.", "includes": ["Concept exploration", "Research and analysis", "Findings and applications"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "aifashion-03-recommendations", "group": "AI & Fashion Innovation", "categories": ["Technology", "Fashion", "Research"], "title": "AI Fashion Recommendations", "industry": "Fashion & Technology", "status": "Planned", "fictional": false, "summary": "Planned project space exploring how technology can transform fashion discovery, consumer experiences and retail operations.", "includes": ["Concept exploration", "Research and analysis", "Findings and applications"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "aifashion-04-consumer-behaviour", "group": "AI & Fashion Innovation", "categories": ["Technology", "Fashion", "Research"], "title": "Fashion Consumer Behaviour and AI", "industry": "Fashion & Technology", "status": "Planned", "fictional": false, "summary": "Planned project space exploring how technology can transform fashion discovery, consumer experiences and retail operations.", "includes": ["Concept exploration", "Research and analysis", "Findings and applications"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "aifashion-05-marketing", "group": "AI & Fashion Innovation", "categories": ["Technology", "Fashion", "Research"], "title": "AI-Powered Fashion Marketing", "industry": "Fashion & Technology", "status": "Planned", "fictional": false, "summary": "Planned project space exploring how technology can transform fashion discovery, consumer experiences and retail operations.", "includes": ["Concept exploration", "Research and analysis", "Findings and applications"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "aifashion-06-future-retail", "group": "AI & Fashion Innovation", "categories": ["Technology", "Fashion", "Research"], "title": "Future AI Fashion Retail Experiences", "industry": "Fashion & Technology", "status": "Planned", "fictional": false, "summary": "Planned project space exploring how technology can transform fashion discovery, consumer experiences and retail operations.", "includes": ["Concept exploration", "Research and analysis", "Findings and applications"], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "model-01", "group": "Modelling Development", "categories": ["Modelling", "Fashion"], "title": "Modelling foundations", "industry": "Modelling & Creative Industries", "status": "Planned", "fictional": false, "summary": "Planned development project. No assignments, representation or bookings are claimed.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "model-02", "group": "Modelling Development", "categories": ["Modelling", "Fashion"], "title": "Posing development", "industry": "Modelling & Creative Industries", "status": "Planned", "fictional": false, "summary": "Planned development project. No assignments, representation or bookings are claimed.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "model-03", "group": "Modelling Development", "categories": ["Modelling", "Fashion"], "title": "Runway development", "industry": "Modelling & Creative Industries", "status": "Planned", "fictional": false, "summary": "Planned development project. No assignments, representation or bookings are claimed.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "model-04", "group": "Modelling Development", "categories": ["Modelling", "Fashion"], "title": "Fashion lookbook", "industry": "Modelling & Creative Industries", "status": "Planned", "fictional": false, "summary": "Planned development project. No assignments, representation or bookings are claimed.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "model-05", "group": "Modelling Development", "categories": ["Modelling", "Fashion"], "title": "Image consultation", "industry": "Modelling & Creative Industries", "status": "Planned", "fictional": false, "summary": "Planned development project. No assignments, representation or bookings are claimed.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "model-06", "group": "Modelling Development", "categories": ["Modelling", "Fashion"], "title": "Professional digitals", "industry": "Modelling & Creative Industries", "status": "Planned", "fictional": false, "summary": "Planned development project. No assignments, representation or bookings are claimed.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "model-07", "group": "Modelling Development", "categories": ["Modelling", "Fashion"], "title": "Editorial portfolio", "industry": "Modelling & Creative Industries", "status": "Planned", "fictional": false, "summary": "Planned development project. No assignments, representation or bookings are claimed.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "model-08", "group": "Modelling Development", "categories": ["Modelling", "Fashion"], "title": "Beauty portfolio", "industry": "Modelling & Creative Industries", "status": "Planned", "fictional": false, "summary": "Planned development project. No assignments, representation or bookings are claimed.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "model-09", "group": "Modelling Development", "categories": ["Modelling", "Fashion"], "title": "Jewellery portfolio", "industry": "Modelling & Creative Industries", "status": "Planned", "fictional": false, "summary": "Planned development project. No assignments, representation or bookings are claimed.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "model-10", "group": "Modelling Development", "categories": ["Modelling", "Fashion"], "title": "Lifestyle and commercial portfolio", "industry": "Modelling & Creative Industries", "status": "Planned", "fictional": false, "summary": "Planned development project. No assignments, representation or bookings are claimed.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "model-11", "group": "Modelling Development", "categories": ["Modelling", "Fashion"], "title": "UGC portfolio", "industry": "Modelling & Creative Industries", "status": "Planned", "fictional": false, "summary": "Planned development project. No assignments, representation or bookings are claimed.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "model-12", "group": "Modelling Development", "categories": ["Modelling", "Fashion"], "title": "Comp card and modelling CV", "industry": "Modelling & Creative Industries", "status": "Planned", "fictional": false, "summary": "Planned development project. No assignments, representation or bookings are claimed.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "model-13", "group": "Modelling Development", "categories": ["Modelling", "Fashion"], "title": "Digital modelling portfolio", "industry": "Modelling & Creative Industries", "status": "Planned", "fictional": false, "summary": "Planned development project. No assignments, representation or bookings are claimed.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "model-14", "group": "Modelling Development", "categories": ["Modelling", "Fashion"], "title": "Industry networking", "industry": "Modelling & Creative Industries", "status": "Planned", "fictional": false, "summary": "Planned development project. No assignments, representation or bookings are claimed.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "model-15", "group": "Modelling Development", "categories": ["Modelling", "Fashion"], "title": "Casting preparation", "industry": "Modelling & Creative Industries", "status": "Planned", "fictional": false, "summary": "Planned development project. No assignments, representation or bookings are claimed.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "model-16", "group": "Modelling Development", "categories": ["Modelling", "Fashion"], "title": "Personal model brand and content", "industry": "Modelling & Creative Industries", "status": "Planned", "fictional": false, "summary": "Planned development project. No assignments, representation or bookings are claimed.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "speech-01", "group": "Public Speaking", "categories": ["Communication"], "title": "The Courage to Begin", "industry": "Public Speaking", "status": "Planned", "fictional": false, "summary": "Planned speech project. Not yet delivered; kept separate from delivered speeches.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "speech-02", "group": "Public Speaking", "categories": ["Communication"], "title": "The Future Belongs to Builders", "industry": "Public Speaking", "status": "Planned", "fictional": false, "summary": "Planned speech project. Not yet delivered; kept separate from delivered speeches.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}, {"id": "speech-03", "group": "Public Speaking", "categories": ["Communication"], "title": "The Ambition to Build Something Meaningful", "industry": "Public Speaking", "status": "Planned", "fictional": false, "summary": "Planned speech project. Not yet delivered; kept separate from delivered speeches.", "includes": [], "sections": {"problem": "", "objective": "", "methodology": "", "tools": [], "strategy": "", "implementation": "", "deliverables": [], "results": "", "lessons": "", "supportingFiles": []}}]}, "ventures": {"intro": "This section separates real businesses, early-stage experiments, concepts and long-term ambitions. Every item below is currently a concept or ambition — none is presented as an established company.", "stages": ["Real business", "Early-stage experiment", "Concept", "Long-term ambition"], "items": [{"id": "delicia", "name": "Delicia", "type": "Premium chocolate brand", "stage": "Concept", "tagline": "Elegant, luxurious, giftable and internationally aspirational.", "disclaimer": "A developing business concept, not an established company.", "editableSections": ["Brand story", "Brand philosophy", "Target customers", "Brand positioning", "Product range", "Chocolate flavours", "Packaging concepts", "Luxury visual identity", "Pricing strategy", "Raw material sourcing", "Packaging suppliers", "Shopify-style online store", "Product launch", "Influencer strategy", "Customer retention", "Collectible gifts", "Personalized gifting", "Marketing campaigns", "International expansion"], "experienceConcepts": ["Collectible colour-coded toy inserts", "Special golden teddy bear collectibles", "A reward for collecting ten golden teddy bears, redeemable for an assorted chocolate box and a small gift", "Small merchandise surprises such as hair clips, hairbands, belts and T-shirts", "Personalized chocolate gifting", "A seven-day morning chocolate box with a motivational word or message revealed under each chocolate"]}, {"id": "jewellery", "name": "Premium Handmade Jewellery", "type": "Handmade jewellery brand", "stage": "Concept", "tagline": "Initial market: India. Long-term ambition: international customers.", "disclaimer": "A business concept. No sales, customers or revenue are claimed.", "budget": "Initial budget concept: approximately ₹5,000", "collections": ["Pink and pearl jewellery", "Gemstone jewellery", "Minimal everyday jewellery", "Gold-inspired quiet luxury", "International trend-inspired pieces"], "editableSections": ["Brand positioning", "Customer personas", "Product design", "Materials", "Pricing", "Packaging", "Product photography", "Social media marketing", "Influencer marketing", "Online sales", "Customer experience"]}, {"id": "talentdeck", "name": "TalentDeck", "type": "Professional development & identity platform", "stage": "Concept", "tagline": "Everything you are. Everything you can become.", "disclaimer": "A product concept under development, not a launched application.", "coreIdeas": ["AI personal assistant", "Skills and proficiency tracking", "Languages", "Education", "Certificates", "Projects and publications", "Professional profile", "Digital CV", "QR professional identity", "Calendar and tasks", "Document storage", "Professional development tracking"], "editableSections": []}, {"id": "ai-education", "name": "Future AI Education Company", "type": "Online-first education company", "stage": "Long-term ambition", "tagline": "Personalised, practical and technology-driven learning.", "disclaimer": "A long-term vision, not a currently operating company.", "coreIdeas": ["Personalised AI tutors", "AI-powered learning environments", "Interactive learning", "XR, AR, VR and MR experiences", "Educational smart glasses", "AI wearables", "Intelligent learning assistants", "Robotics", "Multilingual education", "Practical skill development", "Personalised learning pathways", "Future learning devices"], "editableSections": []}]}, "skills": {"note": "These are areas I am developing or intend to demonstrate through projects. Not every area is claimed as advanced expertise.", "categories": [{"name": "Business & Management", "label": "Developing", "items": ["Business strategy", "Business planning", "Entrepreneurship", "Business operations", "Strategic management", "Business model development", "Startup development", "Business analysis", "Project management", "Organisational planning"]}, {"name": "Marketing & Branding", "label": "Developing", "items": ["International marketing", "Brand strategy", "Brand positioning", "Digital marketing", "Social media marketing", "Content marketing", "Consumer behaviour", "Market research", "Marketing campaigns", "Influencer marketing", "Go-to-market strategy", "Customer acquisition", "Customer retention"]}, {"name": "Sales & Business Development", "label": "Developing", "items": ["Sales strategy", "Lead generation", "Sales pipeline management", "Customer relationship management", "Revenue management", "Negotiation", "Business development", "Partnership management", "International business development", "Sales performance analysis"]}, {"name": "Finance & Investment", "label": "Developing", "items": ["Financial planning", "Budgeting", "Financial modelling", "Cash flow analysis", "Startup financial management", "Financial forecasting", "Investment fundamentals", "Business valuation fundamentals", "Financial tracking", "Risk assessment"]}, {"name": "Technology & Innovation", "label": "Developing", "items": ["Artificial intelligence", "AI-powered business solutions", "SaaS business concepts", "Automation", "Digital product development", "Technology-driven education", "AI in fashion", "Innovation research", "Emerging technology"]}, {"name": "Creative & Communication", "label": "Developing", "items": ["Public speaking", "Presentation skills", "Storytelling", "Content creation", "Brand communication", "Creative direction", "Fashion and styling", "Visual branding", "Modelling", "Personal branding"]}, {"name": "Research & Analytical", "label": "Developing", "items": ["Academic research", "Market research", "Data interpretation", "Consumer research", "Competitive analysis", "Report preparation", "Strategic problem-solving", "Business research"]}], "languages": [{"name": "English", "reading": "", "speaking": "", "listening": "", "writing": "", "confirmed": false}, {"name": "Tamil", "reading": "", "speaking": "", "listening": "", "writing": "", "confirmed": false}, {"name": "Mandarin Chinese", "reading": "", "speaking": "", "listening": "", "writing": "", "confirmed": false}, {"name": "French", "reading": "", "speaking": "", "listening": "", "writing": "", "confirmed": false}, {"name": "Japanese", "reading": "", "speaking": "", "listening": "", "writing": "", "confirmed": false}, {"name": "Korean", "reading": "", "speaking": "", "listening": "", "writing": "", "confirmed": false}], "languageNote": "Proficiency levels are intentionally blank until confirmed. Each skill (reading, speaking, listening, writing) can be updated independently.", "software": [{"name": "Microsoft Excel", "learned": false}, {"name": "Microsoft PowerPoint", "learned": false}, {"name": "Microsoft Word", "learned": false}, {"name": "Power BI", "learned": false}, {"name": "Canva", "learned": false}, {"name": "Figma", "learned": false}, {"name": "Google Workspace", "learned": false}, {"name": "CRM platforms", "learned": false}, {"name": "Digital marketing platforms", "learned": false}, {"name": "AI productivity tools", "learned": false}, {"name": "Website development tools", "learned": false}, {"name": "Financial analysis tools", "learned": false}], "softwareNote": "A tool is shown as learned only once it has actually been learned and used."}};</script>
+<script>
+/* Élise portfolio — content-driven renderer.
+   All copy lives in /content/*.json. Edit those (or use /admin) — no code changes needed. */
+(() => {
+  'use strict';
+  const $ = (s, r = document) => r.querySelector(s);
+  const esc = (v) => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const NAV = [
+    ['Home', 'home'], ['About', 'about'], ['Education', 'education'], ['Expertise', 'expertise'], ['Portfolio', 'portfolio'],
+    ['Business & Ventures', 'ventures'], ['Research & Publications', 'research'], ['Creative Portfolio', 'creative'],
+    ['Achievements', 'achievements'], ['Journal', 'journal'], ['Contact', 'contact']
+  ];
+  let D = {}; // data
+  const main = $('#main');
+
+  async function load() { D = { site: window.__DATA__.site, projects: window.__DATA__.projects, ventures: window.__DATA__.ventures, skills: window.__DATA__.skills }; }
+
+  /* ---------- shared pieces ---------- */
+  const chips = (arr, tight) => `<ul class="chips${tight ? ' tight' : ''}">${arr.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
+  const checks = (arr) => `<ul class="check">${arr.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
+  const head = (eyebrow, title, lead, crumb) => `<div class="page-head"><div class="wrap">${crumb || ''}<span class="eyebrow">${esc(eyebrow)}</span><h1 style="font-size:clamp(2.2rem,5vw,4rem)">${esc(title)}</h1><hr class="rule">${lead ? `<p class="lead">${esc(lead)}</p>` : ''}</div></div>`;
+  const statusClass = (s) => s === 'Completed' || s === 'Published' ? 'done' : s === 'In Progress' ? 'progress' : 'planned';
+  const empty = (msg) => `<div class="empty">${esc(msg)}</div>`;
+  const placeholder = (t) => `<span class="placeholder">${esc(t || 'To be added — editable placeholder.')}</span>`;
+
+  function projectCard(p) {
+    return `<a class="card hover reveal" href="#project-${p.id}">
+      <div class="badges"><span class="badge ${statusClass(p.status)}">${esc(p.status)}</span>${p.fictional ? '<span class="badge fict">Fictional case study</span>' : ''}</div>
+      <h3>${esc(p.title)}</h3><div class="meta">${esc(p.industry)}</div><p>${esc(p.summary)}</p></a>`;
+  }
+
+  /* ---------- pages ---------- */
+  const pages = {};
+
+  pages.home = () => {
+    const s = D.site, P = D.projects.items;
+    const featured = [P.find(p => p.id === 'styleverse-ai'), P.find(p => p.id === 'ceo-01-strategy-business-plan'), P.find(p => p.id === 'ceo-05-gtm-growth')].filter(Boolean);
+    return {
+      title: 'Prathikshaa M (Élise) — Personal Portfolio & Professional Journey',
+      desc: s.positioning,
+      html: `
+<section class="hero"><div class="wrap">
+  <span class="eyebrow fade">Personal Portfolio</span>
+  <h1 class="fade d1">${esc(s.name.toUpperCase())}</h1>
+  <p class="alias fade d1">${esc(s.alias)}</p>
+  <p class="sub fade d2">${esc(s.heroLine)}</p>
+  <div class="lead fade d3" style="max-width:660px">${s.intro.map(t => `<p>${esc(t)}</p>`).join('')}</div>
+  <div class="btn-row fade d4"><a class="btn primary" href="#portfolio">Explore My Work</a><a class="btn" href="#cv">Download My CV</a><a class="btn ghost" href="#contact">Let's Connect</a></div>
+  <p class="philosophy-line fade d4">${esc(s.tagline)}</p>
+</div></section>
+
+<section class="block"><div class="wrap split">
+  <div><span class="eyebrow">Introduction</span><h2>An evolving professional identity</h2></div>
+  <div class="reveal"><p class="lead">${esc(s.positioning)}</p>
+  <p>Every section of this site connects to one story: continuously learning, building, experimenting and researching to develop the capabilities to create meaningful businesses and innovations.</p>
+  <div class="btn-row"><a class="btn" href="#about">Read my story</a></div></div>
+</div></section>
+
+<section class="block alt"><div class="wrap"><span class="eyebrow">Areas of interest</span><h2>Where my curiosity lives</h2><hr class="rule">
+  <div class="reveal">${chips(s.interests)}</div></div></section>
+
+<section class="block"><div class="wrap"><span class="eyebrow">Featured projects</span><h2>Selected work</h2><hr class="rule">
+  <div class="grid g3">${featured.map(projectCard).join('')}</div>
+  <div class="btn-row"><a class="btn" href="#portfolio">View all ${P.length} project spaces</a></div></div></section>
+
+<section class="block alt"><div class="wrap"><span class="eyebrow">Ventures, experiments & future businesses</span><h2>Ideas in development</h2><hr class="rule">
+  <p class="lead">${esc(D.ventures.intro)}</p>
+  <div class="grid g4" style="margin-top:2rem">${D.ventures.items.map(v => `<a class="card hover reveal" href="#venture-${v.id}"><div class="badges"><span class="badge">${esc(v.stage)}</span></div><h3>${esc(v.name)}</h3><div class="meta">${esc(v.type)}</div></a>`).join('')}</div></div></section>
+
+<section class="block"><div class="wrap split">
+  <div><span class="eyebrow">Academic background</span><h2>Education</h2></div>
+  <div class="reveal"><h3>${esc(s.education.undergraduate.qualification)}</h3><p>${esc(s.education.undergraduate.institution)}</p>
+  <p class="muted">Planned: ${esc(s.education.postgraduate.programme)}, ${esc(s.education.postgraduate.university)} — target intake ${esc(s.education.postgraduate.intake)}.</p>
+  <div class="btn-row"><a class="btn" href="#education">Academic journey</a></div></div>
+</div></section>
+
+<section class="block alt"><div class="wrap grid g2">
+  <div class="reveal"><span class="eyebrow">Research & publications</span><h2>Research direction</h2><p>${esc(s.research.current.direction)}</p><a class="btn" href="#research">Explore research</a></div>
+  <div class="reveal"><span class="eyebrow">Creative portfolio</span><h2>Fashion & modelling</h2><p>Signature aesthetic: ${esc(s.creative.aesthetic.join(' · '))}.</p><a class="btn" href="#creative">Creative portfolio</a></div>
+</div></section>
+
+<section class="block"><div class="wrap"><span class="eyebrow">Latest updates</span><h2>Journal</h2><hr class="rule">
+  ${s.journal.length ? `<div class="grid g3">${s.journal.slice(0, 3).map(journalCard).join('')}</div>` : empty('No journal posts published yet. Add one in content/site.json or via /admin.')}</div></section>
+
+<section class="block alt"><div class="wrap" style="text-align:center"><span class="eyebrow">Contact</span><h2>Let's connect</h2><p class="lead" style="margin:0 auto 1.5rem">Collaborations, business enquiries, internships and research partnerships are welcome.</p><a class="btn primary" href="#contact">Get in touch</a></div></section>`
+    };
+  };
+
+  pages.about = () => {
+    const s = D.site;
+    return {
+      title: 'About — Prathikshaa M', desc: s.positioning,
+      html: head('About', 'My story and vision', s.positioning) + `
+<section class="block"><div class="wrap split"><div><span class="eyebrow">My story</span><h2>Beyond the textbook</h2></div><div class="reveal">${s.story.map(t => `<p class="lead">${esc(t)}</p>`).join('')}</div></div></section>
+<section class="block alt"><div class="wrap split"><div><span class="eyebrow">My philosophy</span><h2>How I work</h2></div><div class="reveal">${checks(s.philosophy)}
+  <p style="margin-top:1.5rem;font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--gold)">${esc(s.tagline)}</p></div></div></section>
+<section class="block"><div class="wrap split"><div><span class="eyebrow">Long-term ambition</span><h2>Where I'm heading</h2></div><div class="reveal"><p class="lead">${esc(s.ambition)}</p></div></div></section>
+<section class="block alt"><div class="wrap split"><div><span class="eyebrow">Timeline</span><h2>My journey</h2><p class="muted">Select an entry to expand it. Update dates in content/site.json.</p></div><div class="reveal">${timeline(s.timeline.map(t => ({ when: t.date || 'Date to be confirmed', what: t.title, note: t.note, planned: t.kind === 'planned' })))}</div></div></section>
+<section class="block"><div class="wrap split"><div><span class="eyebrow">Personal business academy</span><h2>Continuous learning</h2></div><div class="reveal"><p class="lead">${esc(s.academy.intro)}</p>${chips(s.academy.approach)}<h4 style="margin-top:2rem">Learning timeline</h4>${s.academy.timeline.length ? timeline(s.academy.timeline) : empty('No learning milestones added yet.')}</div></div></section>
+<section class="block alt"><div class="wrap split"><div><span class="eyebrow">International exposure</span><h2>Global ambitions</h2></div><div class="reveal">${chips(s.global.interests)}<div class="notice">${esc(s.global.note)}</div></div></div></section>`
+    };
+  };
+
+  function timeline(items) {
+    return `<ol class="timeline">${items.map((t, i) => `<li class="${t.planned || /planned/i.test(t.what) ? 'planned' : ''}"><button type="button" aria-expanded="false" data-tl="${i}"><span class="when">${esc(t.when)}</span><br><strong>${esc(t.what)}</strong></button>${t.note ? `<div class="note">${esc(t.note)}</div>` : ''}</li>`).join('')}</ol>`;
+  }
+
+  pages.education = () => {
+    const e = D.site.education, u = e.undergraduate, g = e.postgraduate;
+    const ed = (label, arr) => `<details class="expand"><summary>${esc(label)}</summary><div class="in">${arr && arr.length ? checks(arr.map(x => typeof x === 'string' ? x : JSON.stringify(x))) : placeholder('Nothing added yet — will be updated with verified information only.')}</div></details>`;
+    return {
+      title: 'Education — Prathikshaa M', desc: 'Academic journey: B.Com International Business and planned MSc International Marketing and Management.',
+      html: head('Education', 'Academic journey', 'Verified information only — no grades, awards or achievements are invented.') + `
+<section class="block"><div class="wrap split"><div><span class="eyebrow">Undergraduate</span><h2>${esc(u.qualification)}</h2><p>${esc(u.institution)}</p><span class="badge progress">In progress</span></div>
+<div class="reveal">
+  <details class="expand" open><summary>Overall percentage</summary><div class="in">${u.percentage ? esc(u.percentage) : placeholder('To be confirmed.')}</div></details>
+  <details class="expand" open><summary>Academic period</summary><div class="in">${u.period ? esc(u.period) : placeholder('Period to be confirmed.')}</div></details>
+  ${ed('Semester results', u.semesterResults)}${ed('Relevant subjects', u.subjects)}${ed('Academic achievements', u.achievements)}${ed('Research projects', u.researchProjects)}${ed('Conferences', u.conferences)}${ed('Certificates', u.certificates)}${ed('Academic activities', u.activities)}
+</div></div></section>
+<section class="block alt"><div class="wrap split"><div><span class="eyebrow">Postgraduate direction</span><h2>${esc(g.programme)}</h2><p>${esc(g.university)}</p><span class="badge planned">Confirmed plan · ${esc(g.intake)}</span></div>
+<div class="reveal"><div class="notice">${esc(g.status)}</div><h4>Academic interests</h4>${chips(e.interests)}<h4 style="margin-top:2rem">Academic development timeline</h4>${timeline(e.timeline)}</div></div></section>`
+    };
+  };
+
+  pages.expertise = () => {
+    const k = D.skills;
+    return {
+      title: 'Expertise — Prathikshaa M', desc: 'Skills and capabilities I am developing across business, marketing, finance, technology and creativity.',
+      html: head('Expertise', 'Skills and capabilities', k.note) + `
+<section class="block"><div class="wrap">${k.categories.map((c, i) => `<div class="split reveal" style="margin-bottom:3rem"><div><h3>${esc(c.name)}</h3><span class="badge planned">${esc(c.label)}</span></div><div>${chips(c.items, true)}</div></div>`).join('')}</div></section>
+<section class="block alt"><div class="wrap split"><div><span class="eyebrow">Languages</span><h2>Languages</h2></div><div class="reveal"><div class="notice">${esc(k.languageNote)}</div>
+<div class="grid g3">${k.languages.map(l => `<div class="card"><h3>${esc(l.name)}</h3>${['reading', 'speaking', 'listening', 'writing'].map(f => `<div class="meta" style="margin:0">${f}: ${l[f] ? esc(l[f]) : '<span class="placeholder">to be confirmed</span>'}</div>`).join('')}</div>`).join('')}</div></div></div></section>
+<section class="block"><div class="wrap split"><div><span class="eyebrow">Software & digital tools</span><h2>Tools</h2></div><div class="reveal"><div class="notice">${esc(k.softwareNote)}</div>
+<ul class="chips">${k.software.map(s => `<li>${esc(s.name)} — ${s.learned ? 'learned' : '<span class="muted">not yet confirmed</span>'}</li>`).join('')}</ul></div></div></section>`
+    };
+  };
+
+  pages.portfolio = (arg) => {
+    const pr = D.projects;
+    if (arg) return projectPage(arg);
+    const groups = [...new Set(pr.items.map(p => p.group))];
+    return {
+      title: 'Portfolio — Prathikshaa M', desc: 'Project library across business strategy, marketing, sales, finance, technology, research, fashion and communication.',
+      html: head('Portfolio', 'Project library', 'Each project has its own page. Statuses are honest: nothing is marked Completed or Published without evidence.') + `
+<section class="block"><div class="wrap">
+  <div class="filters" role="group" aria-label="Filter projects">${pr.filters.map((f, i) => `<button type="button" data-filter="${esc(f)}" aria-pressed="${i === 0}">${esc(f)}</button>`).join('')}</div>
+  <p class="muted" id="count" aria-live="polite"></p>
+  <div id="projGroups">${groups.map(g => `<div data-group="${esc(g)}"><h3 class="group-title">${esc(g)}</h3><div class="grid g3">${pr.items.filter(p => p.group === g).map(p => `<div data-cats="${esc(p.categories.join('|'))}">${projectCard(p)}</div>`).join('')}</div></div>`).join('')}</div>
+</div></section>`,
+      after() {
+        const btns = [...main.querySelectorAll('[data-filter]')];
+        const apply = (f) => {
+          btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === f)));
+          let n = 0;
+          main.querySelectorAll('[data-cats]').forEach(el => { const show = f === 'All Projects' || el.dataset.cats.split('|').includes(f); el.hidden = !show; if (show) n++; });
+          main.querySelectorAll('[data-group]').forEach(g => { g.hidden = ![...g.querySelectorAll('[data-cats]')].some(e => !e.hidden); });
+          $('#count').textContent = `${n} project space${n === 1 ? '' : 's'} shown`;
+        };
+        btns.forEach(b => b.addEventListener('click', () => apply(b.dataset.filter)));
+        apply('All Projects');
+      }
+    };
+  };
+
+  function projectPage(id) {
+    const p = D.projects.items.find(x => x.id === id);
+    if (!p) return notFound();
+    const s = p.sections, ph = (t) => t ? esc(t) : placeholder();
+    const sec = (n, label, body) => `<div class="detail-sec"><h4>${n}. ${label}</h4>${body}</div>`;
+    return {
+      title: `${p.title} — Prathikshaa M`, desc: p.summary,
+      html: head(p.group, p.title, p.summary, `<span class="crumb"><a href="#portfolio">Portfolio</a> / ${esc(p.group)}</span>`) + `
+<section class="block"><div class="wrap" style="max-width:880px">
+  ${p.fictional ? `<div class="notice"><strong>Fictional case study.</strong> ${esc(p.disclaimer)}</div>` : ''}
+  <div class="badges"><span class="badge ${statusClass(p.status)}">${esc(p.status)}</span>${p.categories.map(c => `<span class="badge planned">${esc(c)}</span>`).join('')}</div>
+  ${p.status === 'Planned' ? '<div class="notice">This project is <strong>planned</strong>. No results or completed work are claimed until evidence is added.</div>' : ''}
+  ${sec(1, 'Project title', esc(p.title))}${sec(2, 'Industry', esc(p.industry))}${sec(3, 'Project overview', esc(p.summary))}
+  ${p.includes.length ? sec('', 'Scope — planned components', checks(p.includes)) : ''}
+  ${sec(4, 'Business problem', ph(s.problem))}${sec(5, 'Objective', ph(s.objective))}${sec(6, 'Research and methodology', ph(s.methodology))}
+  ${sec(7, 'Tools used', s.tools.length ? chips(s.tools) : placeholder('No tools listed yet.'))}
+  ${sec(8, 'Strategy', ph(s.strategy))}${sec(9, 'Implementation', ph(s.implementation))}
+  ${sec(10, 'Deliverables', s.deliverables.length ? checks(s.deliverables) : placeholder('No deliverables yet.'))}
+  ${sec(11, 'Results, if available', ph(s.results))}${sec(12, 'Lessons learned', ph(s.lessons))}
+  ${sec(13, 'Supporting files', s.supportingFiles.length ? checks(s.supportingFiles) : placeholder('No supporting files uploaded yet.'))}
+  ${sec(14, 'Project status', `<span class="badge ${statusClass(p.status)}">${esc(p.status)}</span>`)}
+  <div class="btn-row"><a class="btn" href="#portfolio">← All projects</a></div>
+</div></section>`
+    };
+  }
+
+  pages.ventures = (arg) => {
+    const V = D.ventures;
+    if (arg) {
+      const v = V.items.find(x => x.id === arg); if (!v) return notFound();
+      return {
+        title: `${v.name} — Prathikshaa M`, desc: v.tagline,
+        html: head(v.stage, v.name, v.tagline, `<span class="crumb"><a href="#ventures">Ventures</a> / ${esc(v.name)}</span>`) + `
+<section class="block"><div class="wrap" style="max-width:880px">
+  <div class="badges"><span class="badge">${esc(v.stage)}</span><span class="badge planned">${esc(v.type)}</span></div>
+  <div class="notice">${esc(v.disclaimer)}</div>
+  ${v.budget ? `<p><strong>${esc(v.budget)}</strong></p>` : ''}
+  ${v.experienceConcepts ? `<h3>Product experience concepts</h3>${checks(v.experienceConcepts)}` : ''}
+  ${v.collections ? `<h3>Potential collections</h3>${checks(v.collections)}` : ''}
+  ${v.coreIdeas ? `<h3>Core ideas</h3>${checks(v.coreIdeas)}` : ''}
+  ${v.editableSections && v.editableSections.length ? `<h3 style="margin-top:2.5rem">Editable sections</h3>${v.editableSections.map(x => `<details class="expand"><summary>${esc(x)}</summary><div class="in">${placeholder()}</div></details>`).join('')}` : ''}
+  <div class="btn-row"><a class="btn" href="#ventures">← All ventures</a></div>
+</div></section>`
+      };
+    }
+    return {
+      title: 'Ventures, Experiments & Future Businesses — Prathikshaa M', desc: V.intro,
+      html: head('Business & Ventures', 'Ventures, Experiments & Future Businesses', V.intro) + `
+<section class="block"><div class="wrap"><p class="muted" style="font-size:.85rem;margin-bottom:.6rem">Stages used on this site</p><div style="margin-bottom:2rem">${chips(V.stages, true)}</div>
+<div class="grid g2">${V.items.map(v => `<a class="card hover reveal" href="#venture-${v.id}"><div class="badges"><span class="badge">${esc(v.stage)}</span></div><h3>${esc(v.name)}</h3><div class="meta">${esc(v.type)}</div><p>${esc(v.tagline)}</p><p class="muted" style="font-size:.85rem">${esc(v.disclaimer)}</p></a>`).join('')}</div></div></section>`
+    };
+  };
+
+  pages.research = () => {
+    const r = D.site.research;
+    return {
+      title: 'Research & Publications — Prathikshaa M', desc: r.current.direction,
+      html: head('Research & Publications', 'Research library', 'Nothing is shown as published unless it has actually been published.') + `
+<section class="block"><div class="wrap split"><div><span class="eyebrow">Categories</span><h2>Research areas</h2></div><div class="reveal">${chips(r.categories)}</div></div></section>
+<section class="block alt"><div class="wrap split"><div><span class="eyebrow">Current direction</span><h2>Local-market research</h2><span class="badge planned">${esc(r.current.status)}</span></div>
+<div class="reveal"><p class="lead">${esc(r.current.direction)}</p>${r.current.fields.map(f => `<details class="expand"><summary>${esc(f)}</summary><div class="in">${placeholder()}</div></details>`).join('')}</div></div></section>
+<section class="block"><div class="wrap"><span class="eyebrow">Publications</span><h2>Publication archive</h2><hr class="rule"><div class="grid g2">
+${r.publications.map(p => `<div class="card"><div class="badges"><span class="badge fict">${esc(p.status)}</span></div><h3>${esc(p.title)}</h3>${['authors', 'venue', 'date', 'doi', 'abstract', 'pdf'].map(f => `<div class="meta" style="margin:0 0 .3rem">${f === 'doi' ? 'DOI / official link' : f === 'venue' ? 'Journal or conference' : f}: ${p[f] ? esc(p[f]) : '<span class="placeholder">to be added</span>'}</div>`).join('')}</div>`).join('')}</div></div></section>`
+    };
+  };
+
+  pages.creative = () => {
+    const c = D.site.creative, m = D.projects.items.filter(p => p.group === 'Modelling Development'), a = D.projects.items.filter(p => p.group === 'AI & Fashion Innovation'), sp = D.projects.items.filter(p => p.group === 'Public Speaking'), com = D.site.communication;
+    return {
+      title: 'Creative Portfolio — Prathikshaa M', desc: 'Fashion, modelling, public speaking and creative direction.',
+      html: head('Creative Portfolio', 'Fashion, modelling & communication', c.note) + `
+<section class="block"><div class="wrap split"><div><span class="eyebrow">Interests</span><h2>Creative interests</h2></div><div class="reveal">${chips(c.interests)}<h4 style="margin-top:2rem">Signature aesthetic</h4>${chips(c.aesthetic)}</div></div></section>
+<section class="block alt"><div class="wrap"><span class="eyebrow">Collection ${esc(c.collection.number)}</span><h2>${esc(c.collection.title)}</h2><p class="lead">Theme: ${esc(c.collection.theme)} · Secondary influence: ${esc(c.collection.influence)}</p><hr class="rule">
+<div class="grid g4">${c.collection.fields.map(f => `<div class="card"><h4>${esc(f)}</h4>${placeholder()}</div>`).join('')}</div></div></section>
+<section class="block"><div class="wrap"><span class="eyebrow">Galleries</span><h2>Photo galleries</h2><hr class="rule">
+<div class="gallery">${c.galleries.map(g => `<div class="slot">${esc(g)}<br>— no images yet —</div>`).join('')}</div></div></section>
+<section class="block alt"><div class="wrap"><span class="eyebrow">Modelling development</span><h2>16 project spaces</h2><p class="muted">All marked Planned unless evidence of completion exists.</p><hr class="rule"><div class="grid g4">${m.map(projectCard).join('')}</div></div></section>
+<section class="block"><div class="wrap"><span class="eyebrow">AI & fashion</span><h2>Six AI-fashion innovation projects</h2><hr class="rule"><div class="grid g3">${a.map(projectCard).join('')}</div></div></section>
+<section class="block alt"><div class="wrap"><span class="eyebrow">Public speaking & communication</span><h2>Communication portfolio</h2><hr class="rule">${chips(com.areas)}<div class="notice">${esc(com.note)}</div>
+<h3 style="margin-top:2rem">Speech projects (planned)</h3><div class="grid g3">${sp.map(projectCard).join('')}</div>
+<h3 style="margin-top:2rem">Media gallery</h3>${empty('No recordings, presentations, certificates or event participation added yet.')}</div></section>`
+    };
+  };
+
+  pages.achievements = () => {
+    const s = D.site;
+    return {
+      title: 'Achievements — Prathikshaa M', desc: 'Verified achievements and certifications archive.',
+      html: head('Achievements', 'Achievements & certifications', 'Only verified achievements are listed as achievements.') + `
+<section class="block"><div class="wrap"><div class="grid g3">${s.achievementCategories.map(cat => {
+        const items = s.achievements.filter(a => a.category === cat);
+        return `<div class="card"><h3>${esc(cat)}</h3>${items.length ? items.map(a => `<p><strong>${esc(a.title)}</strong><br><span class="muted">${esc(a.issuer || '')} ${esc(a.date || '')}</span></p>`).join('') : `<p class="placeholder">None added yet.</p>`}</div>`;
+      }).join('')}</div>
+<h3 style="margin-top:3rem">Upcoming opportunities</h3>${s.upcoming.length ? checks(s.upcoming.map(u => u.title + ' — ' + (u.status || 'Upcoming'))) : empty('No upcoming opportunities listed. Items added here carry an editable status and are not shown as achievements.')}</div></section>`
+    };
+  };
+
+  function journalCard(j) {
+    return `<a class="card hover" href="#journal-${esc(j.id || slug(j.title))}"><div class="meta">${esc(j.category)} · ${esc(j.date)}</div><h3>${esc(j.title)}</h3><p>${esc(j.excerpt || '')}</p></a>`;
+  }
+  pages.journal = (arg) => {
+    const J = D.site.journal, cats = D.site.journalCategories;
+    if (arg) {
+      const j = J.find(x => (x.id || slug(x.title)) === arg); if (!j) return notFound();
+      return { title: `${j.title} — Prathikshaa M`, desc: j.excerpt || '', html: head(j.category, j.title, '', `<span class="crumb"><a href="#journal">Journal</a> / ${esc(j.date)}</span>`) + `<section class="block"><div class="wrap" style="max-width:720px">${(j.body || '').split(/\n\n+/).map(p => `<p class="lead">${esc(p)}</p>`).join('')}<div class="btn-row"><a class="btn" href="#journal">← Journal</a></div></div></section>` };
+    }
+    return {
+      title: 'Journal — Prathikshaa M', desc: 'Business observations, ideas and reflections.',
+      html: head('Journal', 'Journal & ideas', 'Business observations, startup ideas, marketing insights, technology trends and learning reflections.') + `
+<section class="block"><div class="wrap"><label class="sr" for="jq" style="position:absolute;left:-9999px">Search journal</label><input id="jq" class="search" type="search" placeholder="Search the journal…">
+<div class="filters" id="jcats"><button type="button" data-cat="" aria-pressed="true">All</button>${cats.map(c => `<button type="button" data-cat="${esc(c)}" aria-pressed="false">${esc(c)}</button>`).join('')}</div>
+<div class="grid g3" id="jlist"></div></div></section>`,
+      after() {
+        let cat = '';
+        const draw = () => {
+          const q = $('#jq').value.toLowerCase();
+          const items = J.filter(j => (!cat || j.category === cat) && (!q || (j.title + ' ' + (j.excerpt || '') + ' ' + (j.body || '')).toLowerCase().includes(q)));
+          $('#jlist').innerHTML = items.length ? items.map(journalCard).join('') : `<div style="grid-column:1/-1">${empty(J.length ? 'No posts match your search.' : 'No journal posts published yet.')}</div>`;
+        };
+        $('#jq').addEventListener('input', draw);
+        $('#jcats').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; cat = b.dataset.cat; $('#jcats').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); draw(); });
+        draw();
+      }
+    };
+  };
+
+  pages.contact = () => {
+    const c = D.site.contact;
+    const link = (label, url, text) => url ? `<li><strong>${label}</strong><br><a href="${esc(url)}" rel="noopener" target="_blank">${esc(text || url)}</a></li>` : `<li class="muted">${label}: <span class="placeholder">to be added</span></li>`;
+    return {
+      title: 'Contact — Prathikshaa M', desc: 'Get in touch for collaborations, business enquiries, internships and research partnerships.',
+      html: head('Contact', "Let's connect", 'Collaborations, business enquiries, internships and professional opportunities, and research partnerships.') + `
+<section class="block"><div class="wrap" style="max-width:760px">
+<ul class="check" style="font-size:1.05rem">
+${c.email ? `<li><strong>Email</strong><br><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></li>` : ''}
+${link('Instagram', c.instagram, c.instagramHandle)}
+${c.linkedin ? link('LinkedIn', c.linkedin) : ''}
+${c.otherLinks.map(l => link(esc(l.label), l.url)).join('')}
+</ul>
+<div class="btn-row">${c.email ? `<a class="btn primary" href="mailto:${esc(c.email)}">Send an email</a>` : ''}${c.instagram ? `<a class="btn" href="${esc(c.instagram)}" target="_blank" rel="noopener">Instagram</a>` : ''}</div>
+<p class="muted" style="font-size:.85rem;margin-top:1.5rem">Privacy: this site has no forms and collects no data.</p>
+</div></section>`
+    };
+  };
+
+  pages.cv = () => {
+    const s = D.site, k = D.skills, e = s.education, cv = s.cv;
+    const sec = (t, b) => b ? `<h2>${t}</h2>${b}` : '';
+    const list = (a) => a.length ? `<ul class="list">${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+    const projs = D.projects.items.filter(p => p.status === 'Completed' || p.status === 'Published');
+    const planned = D.projects.items.filter(p => p.status === 'In Progress');
+    return {
+      title: 'CV — Prathikshaa M', desc: 'Curriculum vitae.',
+      html: `<div class="page-head no-print"><div class="wrap"><span class="eyebrow">Curriculum vitae</span><h1 style="font-size:clamp(2.2rem,5vw,4rem)">Master CV</h1><hr class="rule"><p class="lead">${esc(cv.note)}</p>
+<div class="tabs" role="group" aria-label="CV version">${cv.variants.map((v, i) => `<button type="button" data-cv="${esc(v)}" aria-pressed="${i === 0}">${esc(v)}</button>`).join('')}</div>
+<p class="muted" style="font-size:.85rem">Printing and PDF export work in the downloaded copy of the site, not in this preview.</p></div></div>
+<section class="block"><div class="wrap"><article class="cv-sheet">
+<h1>${esc(s.name.toUpperCase())}</h1><p class="alias" style="font-size:1.3rem">${esc(s.alias)}</p><p class="muted" id="cvVariant">Master CV</p><p>${esc(s.location)}${s.contact.email ? ' · ' + esc(s.contact.email) : ''}${s.contact.instagramHandle ? ' · Instagram ' + esc(s.contact.instagramHandle) : ''}</p>
+${sec('Professional summary', `<p>${esc(cv.summary || s.positioning)}</p>`)}
+${sec('Education', `<p><strong>${esc(e.undergraduate.qualification)}</strong>, ${esc(e.undergraduate.institution)} — in progress${e.undergraduate.percentage ? ', ' + esc(e.undergraduate.percentage) : ''}${e.undergraduate.period ? ' (' + esc(e.undergraduate.period) + ')' : ''}</p><p>Planned: ${esc(e.postgraduate.programme)}, ${esc(e.postgraduate.university)} (target ${esc(e.postgraduate.intake)}) — not yet commenced.</p>`)}
+${sec('Experience', cv.experience.length ? cv.experience.map(x => `<p><strong>${esc(x.role)}</strong>, ${esc(x.org)} ${esc(x.dates || '')}<br>${esc(x.detail || '')}</p>`).join('') : '')}
+${sec('Projects', projs.length ? list(projs.map(p => p.title + ' (' + p.status + ')')) : '<p class="placeholder">Completed projects will be listed here once evidence is added.</p>' + (planned.length ? '<p>In progress: ' + esc(planned.map(p => p.title).join(', ')) + '</p>' : ''))}
+${sec('Skills (developing)', `<p>${esc(k.categories.map(c => c.name).join(' · '))}</p>`)}
+${sec('Certifications', list(cv.certifications))}
+${sec('Publications', s.research.publications.some(p => /^published/i.test(p.status)) ? list(s.research.publications.filter(p => /^published/i.test(p.status)).map(p => p.title)) : '')}
+${sec('Achievements', list(s.achievements.map(a => a.title)))}
+${sec('Languages', `<p>${esc(k.languages.map(l => l.name + (l.confirmed ? '' : ' (level to be confirmed)')).join(' · '))}</p>`)}
+</article></div></section>`,
+      after() {
+        
+        main.querySelectorAll('[data-cv]').forEach(b => b.addEventListener('click', () => { main.querySelectorAll('[data-cv]').forEach(x => x.setAttribute('aria-pressed', String(x === b))); $('#cvVariant').textContent = b.dataset.cv; }));
+      }
+    };
+  };
+
+  function notFound() {
+    return { title: 'Not found — Prathikshaa M', desc: '', html: head('404', 'Page not found', 'That page does not exist.') + '<section class="block"><div class="wrap"><a class="btn primary" href="#home">Return home</a></div></section>' };
+  }
+
+  /* ---------- router ---------- */
+  let stack = [], cur = null, goingBack = false;
+  function route() {
+    const h = location.hash.replace(/^#/, '');
+    const m = h.match(/^(project|venture|journal)-(.+)$/);
+    const name = m ? ({ project: 'portfolio', venture: 'ventures', journal: 'journal' })[m[1]] : h;
+    const arg = m ? m[2] : undefined;
+    const key = !name ? 'home' : name;
+    const page = (pages[key] || notFound)(arg);
+    document.title = page.title;
+    const md = $('meta[name="description"]'); if (md) md.setAttribute('content', page.desc || '');
+    const now = location.hash || '#';
+    if (!goingBack && cur !== null && cur !== now) stack.push(cur);
+    goingBack = false; cur = now;
+    const back = key === 'home' ? '' : '<div class="backbar"><div class="wrap"><button type="button" class="back-btn" id="backBtn">← Back</button></div></div>';
+    main.innerHTML = back + page.html;
+    const bb = $('#backBtn');
+    if (bb) bb.addEventListener('click', () => {
+      const target = stack.length ? stack.pop() : (arg ? '#' + key : '#');
+      if (target === (location.hash || '#')) return;
+      goingBack = true; location.hash = target;
+    });
+    window.scrollTo(0, 0);
+    
+    document.querySelectorAll('#navList a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + key));
+    $('#mainNav').classList.remove('open'); $('#menuBtn').setAttribute('aria-expanded', 'false');
+    if (page.after) page.after();
+    observe();
+    main.querySelectorAll('[data-tl]').forEach(b => b.addEventListener('click', () => { const li = b.closest('li'); li.classList.toggle('open'); b.setAttribute('aria-expanded', li.classList.contains('open')); }));
+  }
+
+  function observe() {
+    const els = main.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in')); return; }
+    const io = new IntersectionObserver((en) => en.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { threshold: .08 });
+    els.forEach(e => io.observe(e));
+  }
+
+  function chrome() {
+    $('#navList').innerHTML = NAV.map(([l, h]) => `<li><a href="#${h}">${esc(l)}</a></li>`).join('') + '<li><a class="btn primary" style="padding:.6rem 1rem" href="#cv">CV</a></li>';
+    $('#footNav').innerHTML = NAV.slice(0, 6).map(([l, h]) => `<li><a href="#${h}">${esc(l)}</a></li>`).join('');
+    $('#footLinks').innerHTML = NAV.slice(6).map(([l, h]) => `<li><a href="#${h}">${esc(l)}</a></li>`).join('');
+    $('#footTag').textContent = D.site.tagline;
+    $('#year').textContent = new Date().getFullYear();
+    $('#menuBtn').addEventListener('click', () => { const o = $('#mainNav').classList.toggle('open'); $('#menuBtn').setAttribute('aria-expanded', String(o)); });
+  }
+
+  load().then(() => { chrome(); window.addEventListener('hashchange', route); route(); })
+    .catch(() => { main.innerHTML = '<div class="wrap" style="padding:120px 24px"><h1>Content could not be loaded</h1><p>Serve this folder from a web server (for example <code>npx serve .</code>) rather than opening index.html directly.</p></div>'; });
+})();
+
+</script>
+
+</body></html>
